@@ -28,11 +28,11 @@ Currently open to roles in **Python/Django Backend · AI/ML Engineering · Data 
 ## Featured Projects
 
 **[AI Document Q&A](https://github.com/suhanigoyal24/ai-qa-backend)** · [Live ↗](https://ai-qa-frontend.vercel.app)  
-RAG-based app — PDF, audio & video ingestion via Whisper, FAISS vectorstore, Gemini answers. 96.3% pytest coverage. Deployed on HuggingFace + Vercel + Neon.  
+ A RAG-based application featuring PDF, audio, and video ingestion utilizing Whisper, FAISS vectorstore, and Gemini.
 `Python` `Django` `Whisper` `FAISS` `Gemini` `Docker` `PostgreSQL`
 
 **[AI Resume Shortlisting & ATS Checker](https://github.com/suhanigoyal24/AIResumeScreening)** · [Live ↗](https://ai-resume-frontend-eta.vercel.app)  
-NLP pipeline that scores resumes against JDs — ~70% reduction in manual review time. 3 REST endpoints, tested on 20+ resume-JD pairs.  
+NLP pipeline that scores resumes against JDs with ~70% reduction in manual review time. 3 REST endpoints, tested on 20+ resume-JD pairs.  
 `Python` `Django` `spaCy` `scikit-learn` `TF-IDF`
 
 **[Fake News Detection System](https://github.com/suhanigoyal24/Fake-News-Detector-Django)** · [Live ↗](https://fake-news-detector-django-2.onrender.com)  
