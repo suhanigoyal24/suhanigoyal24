@@ -10,19 +10,18 @@ Gurugram, India · Immediate Joiner · Open to Relocation
 ## About
 
 BCA Hons. graduate from ITM University Gwalior (CGPA 8.2).  
-I build Django backends, NLP pipelines, and ML-powered REST APIs — shipped and deployed, not just notebooks.
-
+I build Django backends, NLP pipelines, and ML-powered REST APIs that are fully shipped and deployed, not just trapped in notebooks.
 Currently open to roles in **Python/Django Backend · AI/ML Engineering · Data Analytics**
 
 ---
 
 ## Tech Stack
 
-**Backend** — Python, Django, REST APIs, Java, PHP  
-**Databases** — PostgreSQL, MySQL, SQLite, Django ORM  
-**AI / Data** — spaCy, NLTK, scikit-learn, TF-IDF, FAISS, Pandas, NumPy  
-**Cloud & Tooling** — AWS, Docker, HuggingFace, Render, Git, Postman, pytest  
-**Frontend** — JavaScript, HTML5, CSS3, Bootstrap
+**Backend** : Python, Django, REST APIs, Java, PHP  
+**Databases** : PostgreSQL, MySQL, SQLite, Django ORM  
+**AI / Data** : spaCy, NLTK, scikit-learn, TF-IDF, FAISS, Pandas, NumPy  
+**Cloud & Tooling** : AWS, Docker, HuggingFace, Render, Git, Postman, pytest  
+**Frontend** : JavaScript, HTML5, CSS3, Bootstrap
 
 ---
 
@@ -53,7 +52,7 @@ Redesigned 3 client landing pages, executed regression testing across 2 products
 
 ## Achievements
 
-- AWS Cloud Foundations Badge
-- Smart India Hackathon 2025 — led team, delivered prototype in 24 hours
-- MP Police Cybersecurity Hackathon 2025 — coordinated 4-member team
-- Fake News Detector selected as cohort's top project by faculty
+- AWS Cloud Foundations Badge certified.
+- Smart India Hackathon 2025: Led team to deliver a prototype in 24 hours.
+- MP Police Cybersecurity Hackathon 2025: Coordinated a four-member team.
+
