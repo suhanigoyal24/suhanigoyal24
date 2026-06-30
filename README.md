@@ -3,14 +3,14 @@
 Software Development Engineer (SDE) Intern · Python Backend Developer · Django & REST APIs  
 Gurugram, India · Immediate Joiner · Open to Relocation
 
-📧 gsuhani433@gmail.com · [LinkedIn](https://linkedin.com/in/suhani-goyal17) · [Portfolio](https://suhanigoyal24.github.io/My-Portfolio)
+📧 gsuhani433@gmail.com · [LinkedIn](https://linkedin.com/in/suhani-goyal17) · [Portfolio](https://suhanigoyal.vercel.app)
 
 ---
 
 ## About
 
 BCA Hons. graduate from ITM University Gwalior (CGPA 8.2).  
-I design robust Django backends, NLP processing blocks, and database schemas. I specialize in building real, deployed backend servers and AI integrations that operate seamlessly over network protocols, rather than just isolated scripts.
+I design robust Django backends, NLP processing blocks and database schemas. I specialize in building real, deployed backend servers and AI integrations that operate seamlessly over network protocols, rather than just isolated scripts.
 Currently seeking **Software Development Engineer (SDE) Intern · Python Backend Developer** roles.
 
 ---
@@ -38,7 +38,7 @@ Currently seeking **Software Development Engineer (SDE) Intern · Python Backend
 
 **[Fake News Detection System](https://github.com/suhanigoyal24/Fake-News-Detector-Django)** · [Live ↗](https://fake-news-detector-django-2.onrender.com)  
 * Developed a hybrid data validation service using a rule-based filtering layer alongside a trained Support Vector Classifier (SVC) to calculate probability confidence scores.
-* Integrated dynamic URL reference lookups using vector spaces to attach matching source tracking records inside the relational JSON payload.  
+* Engineered an algorithmic NLP pipeline returning binary classification states (Real/Fake), statistical confidence metrics, validation fallback reasoning, and upstream source origin data.
 `Python` `Django` `DRF` `MySQL` `scikit-learn (SVC)` `spaCy` `SQLite`
 
 ---
@@ -47,7 +47,7 @@ Currently seeking **Software Development Engineer (SDE) Intern · Python Backend
 
 **Software Development Engineer Intern** · e-Biz Technocrats Pvt. Ltd. · Jun–Jul 2025  
 * Maintained database synchronization steps and executed strict functional, negative, and regression testing across core web platforms to resolve 20+ performance bugs ahead of release schedules.
-* Optimized payload routing operations and user interface data validations using client-side JavaScript, directly supporting user retention and a corporate enterprise account conversion.
+* Optimized payload routing operations and user interface data validations using client-side JavaScript for client-side form validations and user-interface interactions; the revamped UI workflows contributed to a 15% uplift in conversion rates.
 
 **BCA Hons. (Computer Applications)** · ITM University, Gwalior · 2023–2026 · CGPA 8.2 / 10
 
